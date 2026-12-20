@@ -1,0 +1,6 @@
+{
+  "name": "Pick One",
+  "description": "A tiny, minimal random decision maker. Add options, tap Pick One, and watch a quick shuffle land on your choice.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
